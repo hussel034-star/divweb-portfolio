@@ -1,0 +1,49 @@
+{
+  "entities": {
+    "Booking": {
+      "title": "Booking",
+      "description": "User custom projects booking request.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "fullName": { "type": "string" },
+        "businessName": { "type": "string" },
+        "email": { "type": "string" },
+        "whatsappNumber": { "type": "string" },
+        "projectType": { "type": "string" },
+        "budget": { "type": "number" },
+        "description": { "type": "string" },
+        "fileName": { "type": "string" },
+        "fileSize": { "type": "string" },
+        "fileData": { "type": "string" },
+        "preferredDeadline": { "type": "string" },
+        "status": { "type": "string", "enum": ["Pending", "Reviewing", "In Progress", "Deploying", "Active"] },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "fullName", "businessName", "email", "whatsappNumber", "projectType", "budget", "description", "preferredDeadline", "status", "createdAt"]
+    },
+    "LogEntry": {
+      "title": "LogEntry",
+      "description": "Staging server diagnostic event logging entry.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "level": { "type": "string", "enum": ["info", "success", "warn", "error"] },
+        "message": { "type": "string" },
+        "module": { "type": "string", "enum": ["GIT", "BUILD", "SYSTEM", "DOCKER"] }
+      },
+      "required": ["id", "timestamp", "level", "message", "module"]
+    }
+  },
+  "firestore": {
+    "/bookings/{bookingId}": {
+      "schema": "Booking",
+      "description": "Collection of client project bookings and requirements"
+    },
+    "/logs/{logId}": {
+      "schema": "LogEntry",
+      "description": "System development events and telemetry log trace"
+    }
+  }
+}

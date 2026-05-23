@@ -1,0 +1,91 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Global Safety Net (Default Deny All)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        request.auth.token.email == 'saintamor778@gmail.com' &&
+        request.auth.token.email_verified == true
+      );
+    }
+
+    // Bookings validation and rules logic
+    match /bookings/{bookingId} {
+      allow read: if isSignedIn() || resource == null;
+      allow create: if isSignedIn() && isValidBooking(incoming()) && incoming().status == 'Pending';
+      allow update: if isSignedIn() && (
+        isAdmin() || 
+        (incoming().fullName == existing().fullName && 
+         incoming().email == existing().email && 
+         incoming().createdAt == existing().createdAt &&
+         isValidBooking(incoming()))
+      );
+      allow delete: if isAdmin();
+    }
+
+    function isValidBooking(data) {
+      return data.keys().hasAll([
+        'id', 'fullName', 'businessName', 'email', 'whatsappNumber',
+        'projectType', 'budget', 'description', 'preferredDeadline',
+        'status', 'createdAt'
+      ]) &&
+      data.keys().size() == 11 &&
+      data.id is string && data.id.size() <= 32 &&
+      data.fullName is string && data.fullName.size() <= 128 &&
+      data.businessName is string && data.businessName.size() <= 200 &&
+      data.email is string && data.email.size() <= 128 &&
+      data.whatsappNumber is string && data.whatsappNumber.size() <= 32 &&
+      data.projectType is string && data.projectType.size() <= 128 &&
+      data.budget is number && data.budget >= 0 && data.budget <= 10000000 &&
+      data.description is string && data.description.size() <= 4000 &&
+      data.preferredDeadline is string && data.preferredDeadline.size() <= 64 &&
+      data.status in ['Pending', 'Reviewing', 'In Progress', 'Deploying', 'Active'] &&
+      data.createdAt is string && data.createdAt.size() <= 64;
+    }
+
+    // Logs validation and rules logic
+    match /logs/{logId} {
+      allow read: if isSignedIn() || resource == null;
+      allow create: if isAdmin() || (isSignedIn() && isValidLog(incoming()));
+      allow update, delete: if isAdmin();
+    }
+
+    function isValidLog(data) {
+      return data.keys().hasAll([
+        'id', 'timestamp', 'level', 'message', 'module'
+      ]) &&
+      data.keys().size() == 5 &&
+      data.id is string && data.id.size() <= 64 &&
+      data.timestamp is string && data.timestamp.size() <= 64 &&
+      data.level in ['info', 'success', 'warn', 'error'] &&
+      data.message is string && data.message.size() <= 2000 &&
+      data.module in ['GIT', 'BUILD', 'SYSTEM', 'DOCKER'];
+    }
+  }
+}

@@ -1,0 +1,599 @@
+[STARTUP] Server starting at 2026-05-23T22:36:25.239Z
+[REQUEST] 2026-05-23T22:36:28.667Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:36:29.169Z - GET /api/logs
+[REQUEST] 2026-05-23T22:36:29.772Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:36:38.844Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:36:39.400Z - GET /api/logs
+[REQUEST] 2026-05-23T22:36:40.553Z - GET /api/analytics
+[STARTUP] Server starting at 2026-05-23T22:36:48.325Z
+[REQUEST] 2026-05-23T22:36:49.392Z - GET /
+[REQUEST] 2026-05-23T22:36:49.401Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:36:49.931Z - GET /api/logs
+[REQUEST] 2026-05-23T22:36:50.420Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:36:57.028Z - GET /
+[REQUEST] 2026-05-23T22:36:57.614Z - GET /@vite/client
+[REQUEST] 2026-05-23T22:36:57.641Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T22:36:58.345Z - GET /node_modules/.vite/deps/react.js?v=7136a416
+[REQUEST] 2026-05-23T22:36:58.347Z - GET /node_modules/.vite/deps/react-dom_client.js?v=b4d4b5ab
+[REQUEST] 2026-05-23T22:36:58.357Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T22:36:58.363Z - GET /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=7136a416
+[REQUEST] 2026-05-23T22:36:58.364Z - GET /src/index.css
+[REQUEST] 2026-05-23T22:36:58.390Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T22:36:58.733Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:36:59.336Z - GET /node_modules/.vite/deps/chunk-BIHSIQBV.js?v=c12b4ad2
+[REQUEST] 2026-05-23T22:36:59.463Z - GET /api/logs
+[REQUEST] 2026-05-23T22:36:59.720Z - GET /node_modules/.vite/deps/lucide-react.js?v=c5c6e73c
+[REQUEST] 2026-05-23T22:36:59.725Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T22:36:59.726Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T22:36:59.727Z - GET /src/api.ts
+[REQUEST] 2026-05-23T22:37:00.016Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:00.301Z - GET /node_modules/.vite/deps/motion_react.js?v=3c02e896
+[REQUEST] 2026-05-23T22:37:00.388Z - GET /node_modules/.vite/deps/chunk-ODUM56EE.js?v=c12b4ad2
+[REQUEST] 2026-05-23T22:37:00.970Z - GET /node_modules/.vite/deps/chunk-MY4NHJQ4.js?v=c12b4ad2
+[REQUEST] 2026-05-23T22:37:02.448Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:02.927Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:02.928Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:03.423Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:03.606Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:04.091Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:12.649Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:13.184Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:13.687Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:22.644Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:23.971Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:24.568Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:32.648Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:33.168Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:33.689Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:42.650Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:43.127Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:43.630Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:37:52.353Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:37:52.828Z - GET /api/logs
+[REQUEST] 2026-05-23T22:37:53.387Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:38:02.349Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:38:02.808Z - GET /api/logs
+[REQUEST] 2026-05-23T22:38:03.289Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:38:12.368Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:38:12.869Z - GET /api/logs
+[REQUEST] 2026-05-23T22:38:13.369Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:38:22.348Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:38:22.870Z - GET /api/logs
+[REQUEST] 2026-05-23T22:38:23.424Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:38:32.650Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:38:33.204Z - GET /api/logs
+[REQUEST] 2026-05-23T22:38:33.747Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:38:42.647Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:38:43.147Z - GET /api/logs
+[REQUEST] 2026-05-23T22:38:43.668Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:38:52.647Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:38:53.147Z - GET /api/logs
+[REQUEST] 2026-05-23T22:38:53.649Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:39:02.654Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:39:03.167Z - GET /api/logs
+[REQUEST] 2026-05-23T22:39:03.670Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:39:12.649Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:39:13.168Z - GET /api/logs
+[REQUEST] 2026-05-23T22:39:13.688Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:39:22.649Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:39:23.191Z - GET /api/logs
+[REQUEST] 2026-05-23T22:39:23.688Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:39:33.336Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:39:33.922Z - GET /api/logs
+[REQUEST] 2026-05-23T22:39:34.521Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:39:42.655Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:39:43.195Z - GET /api/logs
+[REQUEST] 2026-05-23T22:39:43.751Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:39:52.661Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:39:53.140Z - GET /api/logs
+[REQUEST] 2026-05-23T22:39:53.652Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:40:02.661Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:03.177Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:03.730Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:40:12.645Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:13.125Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:13.627Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:40:22.664Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:23.187Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:24.310Z - GET /api/analytics
+[STARTUP] Server starting at 2026-05-23T22:40:32.515Z
+[STARTUP] Server starting at 2026-05-23T22:40:39.792Z
+[REQUEST] 2026-05-23T22:40:40.678Z - GET /
+[REQUEST] 2026-05-23T22:40:42.647Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:43.188Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:44.306Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:40:51.510Z - GET /
+[REQUEST] 2026-05-23T22:40:52.048Z - GET /@vite/client
+[REQUEST] 2026-05-23T22:40:52.049Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T22:40:52.656Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T22:40:52.665Z - GET /src/index.css
+[REQUEST] 2026-05-23T22:40:52.673Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T22:40:52.678Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:53.246Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:53.384Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T22:40:53.385Z - GET /src/api.ts
+[REQUEST] 2026-05-23T22:40:53.386Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T22:40:53.745Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:40:54.986Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:58.137Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:40:58.141Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:58.666Z - GET /api/logs
+[REQUEST] 2026-05-23T22:40:58.875Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:40:59.385Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:41:05.248Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:41:05.794Z - GET /api/logs
+[REQUEST] 2026-05-23T22:41:06.315Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:41:15.015Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:41:16.222Z - GET /api/logs
+[REQUEST] 2026-05-23T22:41:16.839Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:41:25.025Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:41:25.646Z - GET /api/logs
+[REQUEST] 2026-05-23T22:41:26.957Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:41:35.302Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:41:35.970Z - GET /api/logs
+[REQUEST] 2026-05-23T22:41:36.558Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:41:45.002Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:41:45.638Z - GET /api/logs
+[REQUEST] 2026-05-23T22:41:46.240Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:41:55.806Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:41:56.465Z - GET /api/logs
+[REQUEST] 2026-05-23T22:41:56.991Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:42:05.019Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:42:05.559Z - GET /api/logs
+[REQUEST] 2026-05-23T22:42:06.050Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:42:15.018Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:42:15.531Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:13.624Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:46:13.927Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:14.516Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:46:15.660Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:46:16.022Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:16.388Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:46:25.012Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:46:25.386Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:25.731Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:46:35.205Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:46:35.545Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:35.926Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:46:45.624Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:46:45.926Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:46.237Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:46:56.489Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:46:56.869Z - GET /api/logs
+[REQUEST] 2026-05-23T22:46:57.156Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:47:06.014Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:47:06.311Z - GET /api/logs
+[REQUEST] 2026-05-23T22:47:06.614Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:47:15.905Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:47:16.274Z - GET /api/logs
+[REQUEST] 2026-05-23T22:47:16.596Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:47:25.643Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:47:26.167Z - GET /api/logs
+[REQUEST] 2026-05-23T22:47:26.463Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:47:35.631Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:47:36.042Z - GET /api/logs
+[REQUEST] 2026-05-23T22:47:36.376Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:47:45.644Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:47:46.340Z - GET /api/logs
+[REQUEST] 2026-05-23T22:47:46.606Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:47:55.654Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:47:55.959Z - GET /api/logs
+[REQUEST] 2026-05-23T22:47:56.260Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:48:05.686Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:48:05.947Z - GET /api/logs
+[REQUEST] 2026-05-23T22:48:06.238Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:48:15.696Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:48:16.016Z - GET /api/logs
+[REQUEST] 2026-05-23T22:48:16.336Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:48:25.636Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:48:25.922Z - GET /api/logs
+[REQUEST] 2026-05-23T22:48:26.204Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:48:35.695Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:48:36.046Z - GET /api/logs
+[REQUEST] 2026-05-23T22:48:36.358Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:48:45.641Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:48:46.016Z - GET /api/logs
+[REQUEST] 2026-05-23T22:48:46.333Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:48:55.651Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:48:56.042Z - GET /api/logs
+[REQUEST] 2026-05-23T22:48:56.377Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:49:05.654Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:49:06.005Z - GET /api/logs
+[REQUEST] 2026-05-23T22:49:06.323Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:49:15.633Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:49:15.961Z - GET /api/logs
+[REQUEST] 2026-05-23T22:49:16.284Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:49:25.636Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:49:26.286Z - GET /api/logs
+[REQUEST] 2026-05-23T22:49:26.585Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:49:35.834Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:49:36.165Z - GET /api/logs
+[REQUEST] 2026-05-23T22:49:36.504Z - GET /api/analytics
+[STARTUP] Server starting at 2026-05-23T22:49:47.386Z
+[STARTUP] Server starting at 2026-05-23T22:49:51.432Z
+[REQUEST] 2026-05-23T22:49:52.513Z - GET /
+[REQUEST] 2026-05-23T22:49:55.673Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:49:56.035Z - GET /api/logs
+[REQUEST] 2026-05-23T22:49:56.429Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:01.371Z - GET /
+[REQUEST] 2026-05-23T22:50:01.716Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T22:50:01.731Z - GET /@vite/client
+[REQUEST] 2026-05-23T22:50:02.098Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T22:50:02.105Z - GET /src/index.css
+[REQUEST] 2026-05-23T22:50:02.769Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T22:50:02.770Z - GET /src/api.ts
+[REQUEST] 2026-05-23T22:50:02.779Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T22:50:02.780Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T22:50:04.244Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:04.549Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:04.552Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:04.862Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:05.045Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:05.363Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:14.268Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:14.582Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:14.889Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:20.258Z - GET /api/fetch-konnectly
+[REQUEST] 2026-05-23T22:50:21.462Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:24.272Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:24.660Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:25.029Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:34.290Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:34.645Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:34.972Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:44.654Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:45.019Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:45.300Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:50:54.398Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:50:54.639Z - GET /api/logs
+[REQUEST] 2026-05-23T22:50:54.963Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:51:04.251Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:51:04.933Z - GET /api/logs
+[REQUEST] 2026-05-23T22:51:05.216Z - GET /api/analytics
+[REQUEST] 2026-05-23T22:51:14.641Z - GET /api/bookings
+[REQUEST] 2026-05-23T22:51:14.977Z - GET /api/logs
+[REQUEST] 2026-05-23T22:51:15.312Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:02:16.289Z - GET /
+[REQUEST] 2026-05-23T23:02:16.687Z - GET /@vite/client
+[REQUEST] 2026-05-23T23:02:16.690Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T23:02:17.018Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T23:02:17.019Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T23:02:17.020Z - GET /src/index.css
+[REQUEST] 2026-05-23T23:02:17.354Z - GET /src/api.ts
+[REQUEST] 2026-05-23T23:02:17.355Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T23:02:17.356Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T23:02:18.641Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:02:18.957Z - GET /api/logs
+[REQUEST] 2026-05-23T23:02:18.958Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:02:19.325Z - GET /api/logs
+[REQUEST] 2026-05-23T23:02:19.497Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:02:19.996Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:02:28.558Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:02:28.919Z - GET /api/logs
+[REQUEST] 2026-05-23T23:02:29.281Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:02:38.536Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:02:38.885Z - GET /api/logs
+[REQUEST] 2026-05-23T23:02:39.240Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:02:48.539Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:02:48.906Z - GET /api/logs
+[REQUEST] 2026-05-23T23:02:49.238Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:02:58.558Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:02:58.945Z - GET /api/logs
+[REQUEST] 2026-05-23T23:02:59.765Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:03:08.833Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:03:09.233Z - GET /api/logs
+[REQUEST] 2026-05-23T23:03:09.709Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:04:20.802Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:04:21.280Z - GET /api/logs
+[REQUEST] 2026-05-23T23:04:21.822Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:04:28.627Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:04:28.993Z - GET /api/logs
+[REQUEST] 2026-05-23T23:04:29.357Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:04:38.648Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:04:39.151Z - GET /api/logs
+[REQUEST] 2026-05-23T23:04:39.722Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:04:48.651Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:04:49.160Z - GET /api/logs
+[REQUEST] 2026-05-23T23:04:49.659Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:04:58.658Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:04:59.138Z - GET /api/logs
+[REQUEST] 2026-05-23T23:04:59.613Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:05:08.646Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:05:09.157Z - GET /api/logs
+[REQUEST] 2026-05-23T23:05:09.635Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:05:18.636Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:05:19.149Z - GET /api/logs
+[REQUEST] 2026-05-23T23:05:19.652Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:05:28.678Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:05:29.124Z - GET /api/logs
+[REQUEST] 2026-05-23T23:05:29.600Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:05:38.894Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:05:39.385Z - GET /api/logs
+[REQUEST] 2026-05-23T23:05:39.798Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:05:48.765Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:05:49.928Z - GET /api/logs
+[REQUEST] 2026-05-23T23:05:50.316Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:05:58.750Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:05:59.200Z - GET /api/logs
+[REQUEST] 2026-05-23T23:05:59.625Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:06:08.628Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:06:09.037Z - GET /api/logs
+[REQUEST] 2026-05-23T23:06:09.452Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:06:18.668Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:06:19.513Z - GET /api/logs
+[REQUEST] 2026-05-23T23:06:20.037Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:07:45.720Z - GET /
+[REQUEST] 2026-05-23T23:07:45.984Z - GET /@vite/client
+[REQUEST] 2026-05-23T23:07:45.987Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T23:07:46.201Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T23:07:46.285Z - GET /src/index.css
+[REQUEST] 2026-05-23T23:07:46.287Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T23:07:46.425Z - GET /src/api.ts
+[REQUEST] 2026-05-23T23:07:46.436Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T23:07:46.437Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T23:07:47.689Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:07:47.933Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:07:47.953Z - GET /api/logs
+[REQUEST] 2026-05-23T23:07:48.162Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:07:48.163Z - GET /api/logs
+[REQUEST] 2026-05-23T23:07:48.507Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:07:57.766Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:07:58.045Z - GET /api/logs
+[REQUEST] 2026-05-23T23:07:58.265Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:08:07.645Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:08:07.987Z - GET /api/logs
+[REQUEST] 2026-05-23T23:08:08.286Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:08:17.645Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:08:17.993Z - GET /api/logs
+[REQUEST] 2026-05-23T23:08:18.235Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:08:27.645Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:08:27.912Z - GET /api/logs
+[REQUEST] 2026-05-23T23:08:28.189Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:08:37.646Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:08:37.882Z - GET /api/logs
+[REQUEST] 2026-05-23T23:08:38.115Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:08:47.873Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:08:48.085Z - GET /api/logs
+[REQUEST] 2026-05-23T23:08:48.317Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:08:57.652Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:08:57.937Z - GET /api/logs
+[REQUEST] 2026-05-23T23:08:58.197Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:09:07.642Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:09:07.803Z - GET /api/logs
+[REQUEST] 2026-05-23T23:09:07.983Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:09:17.668Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:09:17.841Z - GET /api/logs
+[REQUEST] 2026-05-23T23:09:18.068Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:09:27.650Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:09:27.984Z - GET /api/logs
+[REQUEST] 2026-05-23T23:09:28.308Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:09:37.655Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:09:37.860Z - GET /api/logs
+[REQUEST] 2026-05-23T23:09:38.117Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:09:47.635Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:09:47.866Z - GET /api/logs
+[REQUEST] 2026-05-23T23:09:48.042Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:09:57.636Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:09:57.938Z - GET /api/logs
+[REQUEST] 2026-05-23T23:09:58.242Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:10:07.667Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:10:07.965Z - GET /api/logs
+[REQUEST] 2026-05-23T23:10:08.246Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:10:17.658Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:10:17.925Z - GET /api/logs
+[REQUEST] 2026-05-23T23:10:18.247Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:10:27.634Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:10:28.026Z - GET /api/logs
+[REQUEST] 2026-05-23T23:10:28.326Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:10:37.647Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:10:37.948Z - GET /api/logs
+[REQUEST] 2026-05-23T23:10:38.286Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:10:47.650Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:10:47.939Z - GET /api/logs
+[REQUEST] 2026-05-23T23:10:48.250Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:10:57.691Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:10:57.883Z - GET /api/logs
+[REQUEST] 2026-05-23T23:10:58.058Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:11:07.651Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:11:07.959Z - GET /api/logs
+[REQUEST] 2026-05-23T23:11:08.242Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:11:17.910Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:11:18.204Z - GET /api/logs
+[REQUEST] 2026-05-23T23:11:18.515Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:11:27.692Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:11:28.062Z - GET /api/logs
+[REQUEST] 2026-05-23T23:11:28.401Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:11:37.653Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:11:38.001Z - GET /api/logs
+[REQUEST] 2026-05-23T23:11:38.321Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:11:47.649Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:11:47.919Z - GET /api/logs
+[REQUEST] 2026-05-23T23:11:48.183Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:11:57.654Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:11:57.892Z - GET /api/logs
+[REQUEST] 2026-05-23T23:11:58.092Z - GET /api/analytics
+[STARTUP] Server starting at 2026-05-23T23:12:01.180Z
+[STARTUP] Server starting at 2026-05-23T23:12:08.770Z
+[REQUEST] 2026-05-23T23:12:09.100Z - GET /
+[REQUEST] 2026-05-23T23:12:17.854Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:12:18.236Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:12:20.005Z - GET /
+[REQUEST] 2026-05-23T23:12:20.551Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T23:12:20.554Z - GET /@vite/client
+[REQUEST] 2026-05-23T23:12:21.129Z - GET /node_modules/.vite/deps/react_jsx-dev-runtime.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:21.165Z - GET /node_modules/.vite/deps/react.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:21.167Z - GET /node_modules/.vite/deps/react-dom_client.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:21.177Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T23:12:21.186Z - GET /src/index.css
+[REQUEST] 2026-05-23T23:12:21.710Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T23:12:21.924Z - GET /node_modules/.vite/deps/chunk-BIHSIQBV.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:25.414Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T23:12:25.415Z - GET /src/api.ts
+[REQUEST] 2026-05-23T23:12:25.417Z - GET /node_modules/.vite/deps/lucide-react.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:25.422Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T23:12:36.803Z - GET /node_modules/.vite/deps/chunk-ODUM56EE.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:36.805Z - GET /node_modules/.vite/deps/motion_react.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:38.467Z - GET /node_modules/.vite/deps/chunk-MY4NHJQ4.js?v=c1bda089
+[REQUEST] 2026-05-23T23:12:39.588Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:12:39.704Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:00.328Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:00.424Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:09.633Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:09.707Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:19.666Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:19.755Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:29.642Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:29.712Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:39.657Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:39.706Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:49.910Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:49.954Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:13:59.569Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:13:59.605Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:14:09.652Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:14:09.726Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:14:19.641Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:14:19.685Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:14:29.661Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:14:29.708Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:14:39.664Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:14:39.720Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:14:49.632Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:14:49.677Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:14:59.650Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:14:59.696Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:15:09.650Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:15:09.685Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:15:19.651Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:15:19.689Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:15:29.661Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:15:29.707Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:15:39.880Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:15:39.918Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[REQUEST] 2026-05-23T23:15:49.663Z - GET /api/bookings
+[CRITICAL UNHANDLED REJECTION] 2026-05-23T23:15:49.707Z - Reason: Error: {"error":"7 PERMISSION_DENIED: Missing or insufficient permissions.","authInfo":{"userId":"admin-service","email":"admin-service@divweb.tech"},"operationType":"list","path":"bookings"}
+    at handleFirestoreError (/app/applet/server.ts:312:9)
+    at <anonymous> (/app/applet/server.ts:329:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[STARTUP] Server starting at 2026-05-23T23:19:14.040Z
+[STARTUP] Server starting at 2026-05-23T23:19:19.000Z
+[REQUEST] 2026-05-23T23:19:20.246Z - GET /
+[REQUEST] 2026-05-23T23:20:40.710Z - GET /
+[REQUEST] 2026-05-23T23:20:40.916Z - GET /src/main.tsx
+[REQUEST] 2026-05-23T23:20:41.013Z - GET /@vite/client
+[REQUEST] 2026-05-23T23:20:41.105Z - GET /src/index.css
+[REQUEST] 2026-05-23T23:20:41.106Z - GET /src/App.tsx
+[REQUEST] 2026-05-23T23:20:41.334Z - GET /node_modules/vite/dist/client/env.mjs
+[REQUEST] 2026-05-23T23:20:41.346Z - GET /src/components/Navbar.tsx
+[REQUEST] 2026-05-23T23:20:41.347Z - GET /src/api.ts
+[REQUEST] 2026-05-23T23:20:41.354Z - GET /src/components/Hero.tsx
+[REQUEST] 2026-05-23T23:20:42.894Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:20:42.905Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:20:43.365Z - GET /api/logs
+[REQUEST] 2026-05-23T23:20:43.499Z - GET /api/logs
+[REQUEST] 2026-05-23T23:20:43.607Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:20:43.798Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:20:53.524Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:20:53.672Z - GET /api/logs
+[REQUEST] 2026-05-23T23:20:53.829Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:21:03.329Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:21:03.478Z - GET /api/logs
+[REQUEST] 2026-05-23T23:21:03.619Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:21:12.721Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:21:12.859Z - GET /api/logs
+[REQUEST] 2026-05-23T23:21:12.994Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:21:23.520Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:21:23.674Z - GET /api/logs
+[REQUEST] 2026-05-23T23:21:23.830Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:21:33.518Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:21:33.666Z - GET /api/logs
+[REQUEST] 2026-05-23T23:21:33.816Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:21:50.725Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:21:50.977Z - GET /api/logs
+[REQUEST] 2026-05-23T23:21:51.115Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:21:53.514Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:21:53.646Z - GET /api/logs
+[REQUEST] 2026-05-23T23:21:53.794Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:22:03.523Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:22:03.670Z - GET /api/logs
+[REQUEST] 2026-05-23T23:22:03.826Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:22:13.551Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:22:13.683Z - GET /api/logs
+[REQUEST] 2026-05-23T23:22:13.855Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:22:23.519Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:22:23.654Z - GET /api/logs
+[REQUEST] 2026-05-23T23:22:23.802Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:22:33.521Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:22:33.658Z - GET /api/logs
+[REQUEST] 2026-05-23T23:22:33.823Z - GET /api/analytics
+[STARTUP] Server starting at 2026-05-23T23:22:42.829Z
+[REQUEST] 2026-05-23T23:22:43.525Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:22:43.973Z - GET /api/logs
+[REQUEST] 2026-05-23T23:22:44.132Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:22:53.536Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:22:53.705Z - GET /api/logs
+[REQUEST] 2026-05-23T23:22:53.859Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:23:03.521Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:23:03.654Z - GET /api/logs
+[REQUEST] 2026-05-23T23:23:03.794Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:23:13.530Z - GET /api/bookings
+[REQUEST] 2026-05-23T23:23:13.668Z - GET /api/logs
+[REQUEST] 2026-05-23T23:23:13.811Z - GET /api/analytics
+[REQUEST] 2026-05-23T23:23:14.840Z - GET /api/bookings
